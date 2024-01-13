@@ -6,3 +6,4 @@ uvicorn
 gunicorn
 urllib3
 six
+python-multipart
