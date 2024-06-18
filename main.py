@@ -2,7 +2,7 @@ from fastapi import FastAPI,UploadFile, File,HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import openai
-from utils.utils import  load_api_key,process_files_and_create_json,query
+from utils.utils import process_files_and_create_json,query
 import os
 import asyncio
 from tempfile import NamedTemporaryFile
@@ -24,9 +24,7 @@ class PromptRequest(BaseModel):
 
 @app.post("/ask")
 async  def ask(prompt_data:PromptRequest):
-    try:   
-        api_key = load_api_key()
-        openai.api_key = api_key    
+    try:    
         res =process_files_and_create_json(prompt_data.prompt)
         return res
     except Exception as e:
@@ -49,8 +47,6 @@ async def voice_question(voice_note: UploadFile = File(...)):
                     continue
                 else:
                     raise HTTPException(status_code=503, detail="Model loading timeout")
-            api_key = load_api_key()
-            openai.api_key = api_key  
             res =process_files_and_create_json(response["text"])
             return res
         os.remove(tmp_filename)  # Clean up the temporary file
