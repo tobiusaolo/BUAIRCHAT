@@ -11,8 +11,7 @@ sentence-transformers==3.0.1
 transformers==4.35.0
 sentencepiece==0.1.99
 
-# AI and OpenAI
-openai==1.63.0
+# AI libraries
 
 # Database and storage
 firebase-admin==6.5.0

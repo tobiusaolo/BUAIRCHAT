@@ -6,13 +6,6 @@ PORT=8000
 # CORS Configuration
 ALLOWED_ORIGINS=["http://localhost:3000","https://yourdomain.com"]
 
-# OpenAI Configuration
-OPENAI_API_TYPE=azure
-OPENAI_AZURE_ENDPOINT=https://your-azure-endpoint.openai.azure.com/
-OPENAI_API_KEY=your-openai-api-key-here
-OPENAI_API_VERSION=2025-01-01-preview
-OPENAI_DEPLOYMENT_NAME=your-deployment-name
-
 # External API Endpoints
 UPLOAD_ENDPOINT=https://your-asr-service.com/upload/
 VOCIFY_ENDPOINT=https://your-tts-service.com/vocify
