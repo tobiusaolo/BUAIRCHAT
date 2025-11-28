@@ -1,16 +1,20 @@
-FROM python:3.10 
+# Use an official Python runtime as a parent image
+FROM python:3.10
 
+# Set the working directory in the container
 WORKDIR /app
 
-RUN apt-get update
-
-ADD requirements.txt .
-
-
-RUN pip install -r requirements.txt
-
+# Copy the current directory contents into the container
 COPY . .
 
-EXPOSE 8080
+# Install required dependencies
+RUN pip install --no-cache-dir -r requirements.txt
 
-CMD ["uvicorn", "main:app", "--reload", "--host", "0.0.0.0", "--port", "8080"] 
+# Set environment variables
+ENV PYTHONPATH=/app
+
+# Expose the FastAPI application port
+EXPOSE 8000
+
+# Run the FastAPI application using Uvicorn
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]

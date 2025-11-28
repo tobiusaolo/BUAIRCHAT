@@ -1,4 +1,34 @@
-fastapi
-openai
-pydantic
-Requests
+# Core FastAPI dependencies
+fastapi==0.115.8
+uvicorn[standard]==0.27.1
+python-multipart==0.0.6
+
+# Data processing and ML
+numpy
+torch
+faiss-cpu
+sentence-transformers==3.0.1
+transformers==4.35.0
+sentencepiece==0.1.99
+
+# AI and OpenAI
+openai==1.63.0
+
+# Database and storage
+firebase-admin==6.5.0
+protobuf
+
+# Configuration
+pydantic==2.10.6
+
+# HTTP requests
+requests==2.32.3
+
+# Logging
+loguru==0.7.2
+
+# PDF processing
+PyMuPDF==1.23.8
+
+# Utilities
+tqdm==4.66.1

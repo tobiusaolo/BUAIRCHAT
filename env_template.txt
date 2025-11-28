@@ -1,0 +1,39 @@
+# Application Configuration
+DEBUG=false
+HOST=0.0.0.0
+PORT=8000
+
+# CORS Configuration
+ALLOWED_ORIGINS=["http://localhost:3000","https://yourdomain.com"]
+
+# OpenAI Configuration
+OPENAI_API_TYPE=azure
+OPENAI_AZURE_ENDPOINT=https://your-azure-endpoint.openai.azure.com/
+OPENAI_API_KEY=your-openai-api-key-here
+OPENAI_API_VERSION=2025-01-01-preview
+OPENAI_DEPLOYMENT_NAME=your-deployment-name
+
+# External API Endpoints
+UPLOAD_ENDPOINT=https://your-asr-service.com/upload/
+VOCIFY_ENDPOINT=https://your-tts-service.com/vocify
+TRANSLATE_ENDPOINT=https://your-translation-service.com/translate
+
+# Hugging Face Configuration
+HF_TOKEN=your-huggingface-token-here
+MODEL_NAME=sentence-transformers/paraphrase-MiniLM-L6-v2
+
+# Firebase Configuration
+FIREBASE_CREDS_PATH=./creds.json
+
+# RAG Configuration
+FAISS_INDEX_PATH=utils/agriculture_index.faiss
+FAISS_DOCUMENTS_PATH=utils/agriculture_index.json
+MAX_RETRIEVAL_DOCS=5
+
+# Logging Configuration
+LOG_LEVEL=INFO
+
+# Security Configuration
+MAX_FILE_SIZE=10485760
+RATE_LIMIT_REQUESTS=100
+RATE_LIMIT_WINDOW=3600
