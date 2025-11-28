@@ -1,5 +1,6 @@
-# JSON files
+# JSON files (ignore all except vector_db/agriculture_documents.json)
 *.json
+!vector_db/agriculture_documents.json
 
 # Python cache
 __pycache__/
